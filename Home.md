@@ -1,2 +1,2 @@
-[Getting started](getting-started)
-[Creating items](creating-items)
+- [Getting started](getting-started)
+- [Creating items](creating-items)
