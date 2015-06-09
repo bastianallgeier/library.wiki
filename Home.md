@@ -1,1 +1,2 @@
-Welcome to the library wiki!
+[Getting started](getting-started)
+[Creating items](creating-items)
