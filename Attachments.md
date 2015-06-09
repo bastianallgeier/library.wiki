@@ -15,3 +15,9 @@ $item->attach('/some/path/image.jpg');
 ```php
 $item->attach('/some/path/image.jpg', 'myimage.jpg');
 ```
+
+## Deleting an attachment
+
+```php
+$item->detach('myimage.jpg);
+```
