@@ -1,4 +1,5 @@
 - [Getting started](getting-started)
+- [Items](items)
 - [Creating items](creating-items)
 - [Updating items](updating-items)
 - [Attaching files](attachments)
