@@ -20,6 +20,12 @@ The Library stores each item in its own folder. The folder structure follows the
 etc. 
 ```
 
+## SQLite Index
+
+The Library uses a simple SQLite database as a searchable index and builds on the database class of the Kirby toolkit to provide a nice and clean query api. 
+
+The index is stored in the main directory of the library and can be removed at any time. The Library will take care of rebuilding the index once it's gone. The folder structure, attachments and yaml files are always the original data source, which makes this solution very robust. 
+
 ## Documentation
 
 - [Getting started](getting-started)
