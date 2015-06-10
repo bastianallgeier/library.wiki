@@ -4,6 +4,22 @@ It can handle a couple thousand entries without any problems. It's perfect for s
 
 The Library is also a perfect combination of any kind of text-based data combined with attached files. Each stored item can have any number of additional images, documents, videos, etc. attached. 
 
+## Folder structure
+
+The Library stores each item in its own folder. The folder structure follows the creation date of the item:
+
+```
+- 2015
+-- 06
+--- 10
+---- 32-char-item-id
+----- item.yaml
+----- attachment-1.jpg
+----- attachment-2.pdf
+----- attachment-3.zip
+etc. 
+```
+
 ## Documentation
 
 - [Getting started](getting-started)
